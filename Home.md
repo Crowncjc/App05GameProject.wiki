@@ -67,7 +67,13 @@ The game must be based on an Object-Oriented approach using at least three class
 <img width="1440" alt="Screenshot 2023-05-26 at 11 55 33" src="https://github.com/Crowncjc/App05GameProject/assets/114679613/b86ff58b-43d7-45c2-bc14-f2e5715b0893">
 <img width="1440" alt="Screenshot 2023-05-26 at 11 56 11" src="https://github.com/Crowncjc/App05GameProject/assets/114679613/7966c8cf-4657-4987-8957-c9e1f802fba4">
 
-
+#User Requirements
+1. Player Movement with arrow keys and space bar.
+2. Traps are able to move and rotate.
+3. Animated Player and other Objects.
+4. Multiples Levels.
+5. Player Collects Items around the Map and is displayed.
+ 
 
 
 # Evaluation
